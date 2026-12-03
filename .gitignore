@@ -1,0 +1,34 @@
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+
+# Simulink cache and generated files
+slprj/
+sccprj/
+*.slxc
+*.mdl.autosave
+*.slx.autosave
+
+# MATLAB generated code
+codegen/
+*.mexw64
+
+# Simulation outputs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code workspace settings
+.vscode/
+
+# Large generated data - selectively commit important results
+*.mat
+!01_PV_Model/parameters/*.mat
+!05_Results/data/README.md
